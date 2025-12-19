@@ -1,0 +1,8 @@
+opencv-python
+inference-sdk
+numpy
+ultralytics
+python-socketio
+requests
+pytz
+httpx
